@@ -1,0 +1,72 @@
+[
+  {
+    "claim_id": "CLM-FE7D8B3C",
+    "member_id": "jane@example.com",
+    "claim_type": "Medical",
+    "date_of_service": "2026-05-20",
+    "provider_name": "Dr. Sarah Williams",
+    "billed_amount": 250.0,
+    "status": "Pending Review",
+    "submitted_at": "2026-06-14T20:16:56.025076+00:00"
+  },
+  {
+    "claim_id": "CLM-6804C2C4",
+    "member_id": "jane@example.com",
+    "claim_type": "Medical",
+    "date_of_service": "06/12/2026",
+    "provider_name": "Rmed",
+    "billed_amount": 456.0,
+    "status": "Pending Review",
+    "submitted_at": "2026-06-14T20:47:42.344434+00:00"
+  },
+  {
+    "claim_id": "CLM-FA3009BD",
+    "member_id": "jane@example.com",
+    "claim_type": "Medical",
+    "date_of_service": "06/12/2026",
+    "provider_name": "CedarParkFamily",
+    "billed_amount": 500.0,
+    "status": "Pending Review",
+    "submitted_at": "2026-06-14T20:49:04.936550+00:00"
+  },
+  {
+    "claim_id": "CLM-F14EF339",
+    "member_id": "jane@example.com",
+    "claim_type": "Medical",
+    "date_of_service": "2026-06-14",
+    "provider_name": "CedarPark Pediatrician",
+    "billed_amount": 500.0,
+    "status": "Pending Review",
+    "submitted_at": "2026-06-14T23:59:40.956335+00:00"
+  },
+  {
+    "claim_id": "CLM-D58313D1",
+    "member_id": "jane@example.com",
+    "claim_type": "Medical",
+    "date_of_service": "2026-06-12",
+    "provider_name": "Dell Children's",
+    "billed_amount": 200.0,
+    "status": "Pending Review",
+    "submitted_at": "2026-06-16T18:40:41.987941+00:00"
+  },
+  {
+    "claim_id": "CLM-B39F70F1",
+    "member_id": "jane@example.com",
+    "claim_type": "Medical",
+    "date_of_service": "2026-05-20",
+    "provider_name": "Dr. Sarah Williams",
+    "billed_amount": 250.0,
+    "status": "Pending Review",
+    "submitted_at": "2026-06-16T22:16:40.141529+00:00"
+  },
+  {
+    "claim_id": "CLM-F110336F",
+    "member_id": "jane@example.com",
+    "claim_type": "Medical",
+    "date_of_service": "2026-06-13",
+    "provider_name": "Kiro Health",
+    "billed_amount": 117.0,
+    "status": "Pending Review",
+    "submitted_at": "2026-06-16T22:50:36.382352+00:00"
+  }
+]

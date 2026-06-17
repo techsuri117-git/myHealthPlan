@@ -1,0 +1,13 @@
+# Pipeline dependencies — already available in the ai-shared pyenv environment.
+# DO NOT run pip install for these — activate ai-shared instead:
+#
+#   pyenv activate ai-shared
+#   python run_pipeline.py
+#
+# Versions confirmed installed in ai-shared:
+#   langchain-anthropic  1.4.4
+#   langchain-core       1.4.1
+#   langgraph            1.2.4
+#   langsmith            0.8.9
+#   python-dotenv        1.2.2
+#   httpx                0.28.1

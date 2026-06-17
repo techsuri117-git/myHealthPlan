@@ -1,0 +1,379 @@
+/* ── Existing base styles ─────────────────────────────── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);
+  min-height: 100vh;
+  color: #333;
+}
+
+/* ── App shell ────────────────────────────────────────── */
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1;
+  padding: 24px 16px;
+}
+
+/* ── Navigation bar ───────────────────────────────────── */
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 24px;
+  background: #1a1a2e;
+  color: white;
+}
+
+.nav-brand {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-right: auto;
+}
+
+.nav-tabs {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-tab {
+  padding: 8px 16px;
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 6px;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.nav-tab.active {
+  background: #0b93f6;
+  border-color: #0b93f6;
+}
+
+.nav-logout {
+  padding: 8px 16px;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.nav-logout:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+/* ── Login page ───────────────────────────────────────── */
+.card {
+  max-width: 420px;
+  margin: 80px auto;
+  padding: 40px 36px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.card h1 {
+  margin-bottom: 6px;
+  text-align: center;
+  color: #1a1a2e;
+  font-size: 1.6rem;
+}
+
+.card .login-brand {
+  text-align: center;
+  color: #0b93f6;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+}
+
+.card input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 14px;
+  transition: border-color 0.2s;
+}
+
+.card input:focus {
+  outline: none;
+  border-color: #0b93f6;
+  box-shadow: 0 0 0 3px rgba(11,147,246,0.1);
+}
+
+.card button[type="submit"] {
+  width: 100%;
+  padding: 13px;
+  background: #0b93f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: background 0.2s;
+}
+
+.card button[type="submit"]:hover {
+  background: #0a7fd4;
+}
+
+.card button[type="submit"]:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+.card .error {
+  color: #d32f2f;
+  font-size: 0.875rem;
+  margin-top: 10px;
+  text-align: center;
+  display: block;
+}
+
+/* Legacy selectors kept for other pages */
+.login-container { max-width: 420px; margin: 80px auto; }
+.form-group { margin-bottom: 16px; }
+.btn-primary { width: 100%; padding: 12px; background: #0b93f6; color: white; border: none; border-radius: 6px; font-size: 1rem; cursor: pointer; }
+.error-message { color: #d32f2f; font-size: 0.875rem; margin-top: 12px; text-align: center; }
+
+/* ── Claims page ──────────────────────────────────────── */
+.claims-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.claims-container h2 {
+  margin-bottom: 24px;
+  color: #1a1a2e;
+}
+
+.claims-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.claims-table th,
+.claims-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.claims-table th {
+  background: #1a1a2e;
+  color: white;
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.claims-table tr:last-child td {
+  border-bottom: none;
+}
+
+.claims-table tr:hover td {
+  background: #f9f9f9;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-approved {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-pending {
+  background: #fff8e1;
+  color: #f57f17;
+}
+
+.status-denied {
+  background: #ffebee;
+  color: #c62828;
+}
+
+/* ── Chat styles ──────────────────────────────────────── */
+.chat-page {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 120px);
+}
+
+.chat-page h2 {
+  margin-bottom: 16px;
+  color: #1a1a2e;
+  flex-shrink: 0;
+}
+
+.chat-window {
+  flex: 1;
+  overflow-y: auto;
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.chat-message {
+  display: flex;
+  flex-direction: column;
+  max-width: 75%;
+}
+
+.chat-message.user {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.chat-message.assistant {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+
+.chat-bubble {
+  padding: 10px 14px;
+  border-radius: 18px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.chat-message.user .chat-bubble {
+  background: #0b93f6;
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.chat-message.assistant .chat-bubble {
+  background: #e5e5ea;
+  color: #333;
+  border-bottom-left-radius: 4px;
+}
+
+.chat-sender {
+  font-size: 0.75rem;
+  color: #888;
+  margin-bottom: 4px;
+  padding: 0 4px;
+}
+
+.chat-input-form {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.chat-input {
+  flex: 1;
+  padding: 14px 20px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 28px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  min-height: 50px;
+}
+
+.chat-input:focus {
+  border-color: #0b93f6;
+  box-shadow: 0 0 0 3px rgba(11,147,246,0.1);
+}
+
+.chat-send-btn {
+  padding: 14px 28px;
+  background: #0b93f6;
+  color: white;
+  border: none;
+  border-radius: 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s;
+  min-height: 50px;
+}
+
+.chat-send-btn:hover {
+  background: #0a7fd4;
+}
+
+.chat-send-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.chat-error {
+  color: #d32f2f;
+  font-size: 0.875rem;
+  text-align: center;
+  padding: 8px;
+}
+
+.chat-loading {
+  text-align: center;
+  color: #888;
+  font-size: 0.9rem;
+  padding: 32px;
+}
+
+.chat-status-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-top: 4px;
+  text-transform: capitalize;
+}
+
+.chat-status-collecting {
+  background: #fff8e1;
+  color: #f57f17;
+}
+
+.chat-status-confirming {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.chat-status-completed {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
