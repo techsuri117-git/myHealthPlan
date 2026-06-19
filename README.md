@@ -300,7 +300,7 @@ This project is designed with compliance in mind (HIPAA, SOC 2 Type II, State DO
 
 ## Roadmap
 
-- [ ] GitHub Actions CI (auto-run tests on push)
+- [x] GitHub Actions CI (auto-run tests on push)
 - [ ] Docker + Kubernetes deployment
 - [ ] AWS deployment (Lambda + API Gateway + DynamoDB)
 - [ ] MCP server on AWS with SSE transport
